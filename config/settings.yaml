@@ -1,0 +1,73 @@
+# eBay Scraper Settings
+
+database:
+  path: "data/ebay_scraper.db"
+
+ebay_api:
+  # Get credentials from https://developer.ebay.com/
+  app_id: ""
+  cert_id: ""
+  # OAuth client credentials (userless)
+  client_id: ""
+  client_secret: ""
+  # Rate limits
+  requests_per_day: 5000
+  requests_per_second: 2
+
+pricecharting:
+  # Free API key from https://www.pricecharting.com/api-documentation
+  api_key: ""
+  requests_per_day: 1000
+
+tcgplayer:
+  # No API key needed (uses search API)
+  enabled: true
+
+reddit:
+  # No API key needed (public JSON API)
+  enabled: true
+  subreddits:
+    - hardwareswap
+    - GameSale
+    - buildapcsales
+
+pcpartpicker:
+  # No API needed (scrape-friendly)
+  enabled: true
+
+browser:
+  headless: true
+  timeout_ms: 30000
+  user_agent: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+  # Delay between browser requests (seconds)
+  request_delay: 3.0
+  # Max retries on failure
+  max_retries: 3
+
+scraper:
+  # Use API first, fall back to browser
+  strategy: "hybrid"
+  # How often to do a full refresh vs incremental
+  full_refresh_hours: 24
+  # Skip listings seen in last N hours
+  skip_recent_hours: 4
+
+alerts:
+  # Deal score threshold (0-100) to trigger alert
+  min_deal_score: 60
+  # Price drop % threshold
+  price_drop_percent: 15
+  # Below market % threshold
+  below_market_percent: 20
+  # Notification methods: console, webhook, email
+  methods:
+    - console
+  webhook_url: ""
+  email_to: ""
+  email_from: ""
+
+logging:
+  level: "INFO"
+  file: "data/scraper.log"
+  max_bytes: 10485760  # 10MB
+  backup_count: 5

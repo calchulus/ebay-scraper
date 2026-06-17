@@ -1,0 +1,128 @@
+categories:
+  pokemon_cards:
+    label: "Pokemon Cards"
+    interval_minutes: 30
+    searches:
+      - "pokemon lot"
+      - "pokemon booster box"
+      - "pokemon etb"
+      - "pokemon vintage holo"
+      - "pokemon graded psa 10"
+      - "pokemon illustration rare"
+      - "pokemon alternate art"
+      - "pokemon 1st edition"
+    filters:
+      condition: ["New", "Like New"]
+      max_price: 500
+      free_shipping: false
+    sort: "BestMatch"
+
+  mtg_cards:
+    label: "Magic: The Gathering"
+    interval_minutes: 30
+    searches:
+      - "mtg booster box"
+      - "mtg lot rare"
+      - "mtg reserved list"
+      - "mtg graded bgs 10"
+      - "mtg alpha rare"
+      - "mtg dual land"
+    filters:
+      condition: ["New", "Like New"]
+      max_price: 1000
+    sort: "BestMatch"
+
+  sports_cards:
+    label: "Sports Cards"
+    interval_minutes: 30
+    searches:
+      - "basketball rookie card psa 10"
+      - "baseball auto card"
+      - "football rookie card"
+      - "hockey young guns"
+      - "panini prism silver"
+      - "topps chrome refractor"
+    filters:
+      condition: ["New", "Like New"]
+      max_price: 1000
+    sort: "BestMatch"
+
+  gpus:
+    label: "Graphics Cards"
+    interval_minutes: 15
+    searches:
+      - "rtx 5090"
+      - "rtx 5080"
+      - "rtx 5070 ti"
+      - "rx 9070 xt"
+      - "rx 9070"
+      - "rtx 4090 used"
+      - "rtx 4080 super"
+      - "rtx 4070 ti super"
+    filters:
+      condition: ["New", "Like New", "Used"]
+      max_price: 3000
+    sort: "PricePlusShippingLowest"
+
+  cpus:
+    label: "Processors"
+    interval_minutes: 30
+    searches:
+      - "ryzen 9 9950x"
+      - "ryzen 7 9800x3d"
+      - "ryzen 9 7950x3d"
+      - "core i9 14900k"
+      - "core i7 14700k"
+      - "ryzen 5 9600x"
+    filters:
+      condition: ["New", "Like New"]
+      max_price: 800
+    sort: "PricePlusShippingLowest"
+
+  pc_builds:
+    label: "PC Builds / Systems"
+    interval_minutes: 20
+    searches:
+      - "gaming pc rtx 5080"
+      - "gaming pc rtx 5090"
+      - "gaming pc rtx 4090"
+      - "custom pc build"
+      - "workstation pc"
+      - "streaming pc"
+    filters:
+      condition: ["New", "Like New", "Used"]
+      max_price: 5000
+    sort: "BestMatch"
+
+  figurines:
+    label: "Collectible Figures"
+    interval_minutes: 60
+    searches:
+      - "funko pop vaulted"
+      - "funko pop chase"
+      - "hot toys figure"
+      - "figuarts dragon ball"
+      - "nendoroid sealed"
+      - "statue collectible 1/4"
+    filters:
+      condition: ["New"]
+      max_price: 500
+    sort: "BestMatch"
+
+  retro_games:
+    label: "Retro Games & Consoles"
+    interval_minutes: 60
+    searches:
+      - "gameboy color console"
+      - "gameboy advance sp"
+      - "n64 console complete"
+      - "n64 games lot"
+      - "ps1 console bundle"
+      - "ps2 slim bundle"
+      - "dreamcast console"
+      - "sega saturn"
+      - "snes console"
+    filters:
+      condition: ["New", "Like New", "Used"]
+      max_price: 400
+    sort: "PricePlusShippingLowest"
